@@ -40,7 +40,7 @@ Total: **173,696** lines of code across **730** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,383 · **Forks**: 1,315 · **Open issues**: 1,058 · **Contributors**: 76
+- **Stars**: 11,381 · **Forks**: 1,316 · **Open issues**: 1,058 · **Contributors**: 76
 
 ## Totals (cumulative)
 
@@ -50,12 +50,12 @@ Total: **173,696** lines of code across **730** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 2 | 3 | 10 | 0 | 13 | 0 |
-| last180d | 2026-06-09 | 5 | 15 | 65 | 13 | 105 | 0 |
-| 360d | 2025-12-11 | 76 | 545 | 302 | 414 | 481 | 0 |
-| last720d | 2024-12-16 | 100 | 744 | 302 | 568 | 490 | 1388 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 2 | 3 | 10 | 0 | 11 | 3 |
+| last180d | 2026-06-11 | 5 | 14 | 64 | 13 | 103 | 14 |
+| 360d | 2025-12-13 | 75 | 539 | 302 | 414 | 481 | 585 |
+| last720d | 2024-12-18 | 100 | 744 | 302 | 568 | 490 | 1388 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for kimi-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:40:11Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:12:56Z._
