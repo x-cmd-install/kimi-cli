@@ -40,7 +40,7 @@ Total: **173,696** lines of code across **730** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,384 · **Forks**: 1,315 · **Open issues**: 1,058 · **Contributors**: 76
+- **Stars**: 11,381 · **Forks**: 1,316 · **Open issues**: 1,058 · **Contributors**: 76
 
 ## Totals (cumulative)
 
@@ -50,12 +50,12 @@ Total: **173,696** lines of code across **730** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 2 | 3 | 10 | 0 | 10 | 3 |
-| last180d | 2026-06-14 | 5 | 14 | 62 | 13 | 101 | 14 |
-| 360d | 2025-12-16 | 74 | 528 | 301 | 412 | 481 | 585 |
-| last720d | 2024-12-21 | 100 | 744 | 301 | 568 | 490 | 1388 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 2 | 3 | 9 | 0 | 10 | 3 |
+| last180d | 2026-06-15 | 5 | 14 | 60 | 13 | 100 | 14 |
+| 360d | 2025-12-17 | 73 | 521 | 301 | 412 | 481 | 585 |
+| last720d | 2024-12-22 | 100 | 744 | 301 | 568 | 490 | 1388 |
 
 ## Release assets
 
@@ -86,14 +86,6 @@ Total: **173,696** lines of code across **730** files in the top 5 languages.
 | [kimi-1.52.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/MoonshotAI/kimi-cli/releases/download/1.52.0/kimi-1.52.0-x86_64-unknown-linux-gnu.tar.gz) | 91.2 MiB | `native/linux/x64/glibc` |
 | [kimi-1.52.0-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/MoonshotAI/kimi-cli/releases/download/1.52.0/kimi-1.52.0-x86_64-unknown-linux-gnu.tar.gz.sha256) | 110 B | `native/linux/x64/glibc` |
 
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/kimi-cli). **2** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.50.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for kimi-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kimi-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -103,4 +95,4 @@ Install metadata for kimi-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:56:24Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:47:18Z._
