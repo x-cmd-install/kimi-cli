@@ -50,12 +50,12 @@ Total: **173,696** lines of code across **730** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 2 | 3 | 9 | 0 | 7 | 3 |
-| last180d | 2026-06-17 | 5 | 14 | 59 | 13 | 96 | 12 |
-| 360d | 2025-12-19 | 73 | 511 | 299 | 411 | 481 | 543 |
-| last720d | 2024-12-24 | 100 | 744 | 300 | 568 | 490 | 1388 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 2 | 3 | 8 | 0 | 6 | 3 |
+| last180d | 2026-06-18 | 5 | 14 | 58 | 11 | 96 | 12 |
+| 360d | 2025-12-20 | 72 | 509 | 299 | 411 | 481 | 543 |
+| last720d | 2024-12-25 | 100 | 744 | 300 | 568 | 490 | 1388 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for kimi-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:51:16Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:30:46Z._
